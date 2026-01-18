@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Beautiful Sunflower for My Wifey</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #87CEEB, #FFD700);
+            font-family: 'Arial', sans-serif;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container {
+            position: relative;
+            width: 500px;
+            height: 700px;
+        }
+        .stem {
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 15px;
+            background: #228B22;
+            border-radius: 7px;
+            animation: growStem 3s ease-in-out forwards;
+        }
+        @keyframes growStem {
+            from { height: 0; }
+            to { height: 500px; }
+        }
+        .leaves {
+            position: absolute;
+            bottom: 150px;
+            left: 50%;
+            transform: translateX(-50%);
+            opacity: 0;
+            animation: showLeaves 3s ease-in-out 2s forwards;
+        }
+        .leaf {
+            width: 70px;
+            height: 40px;
+            background: #32CD32;
+            border-radius: 50% 0 50% 0;
+            margin: 15px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        @keyframes showLeaves {
+            to { opacity: 1; }
+        }
+        .flower {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            opacity: 0;
+            animation: bloom 3s ease-in-out 3s forwards;
+        }
+        .center {
+            width: 120px;
+            height: 120px;
+            background: radial-gradient(circle, #8B4513, #654321);
+            border-radius: 50%;
+            position: relative;
+            box-shadow: 0 0 20px rgba(0,0,0,0.3);
+        }
+        .petal {
+            position: absolute;
+            width: 60px;
+            height: 120px;
+            background: linear-gradient(to bottom, #FFD700, #FFA500);
+            border-radius: 50% 50% 20% 20%;
+            top: -60px;
+            left: 30px;
+            transform-origin: bottom center;
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            font-size: 9px;
+            color: #8B4513;
+            font-weight: bold;
+            text-align: center;
+            padding-bottom: 5px;
+            box-sizing: border-box;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        /* 16 petals for a fuller, more realistic sunflower look */
+        .petal:nth-child(1) { transform: rotate(0deg); }
+        .petal:nth-child(2) { transform: rotate(22.5deg); }
+        .petal:nth-child(3) { transform: rotate(45deg); }
+        .petal:nth-child(4) { transform: rotate(67.5deg); }
+        .petal:nth-child(5) { transform: rotate(90deg); }
+        .petal:nth-child(6) { transform: rotate(112.5deg); }
+        .petal:nth-child(7) { transform: rotate(135deg); }
+        .petal:nth-child(8) { transform: rotate(157.5deg); }
+        .petal:nth-child(9) { transform: rotate(180deg); }
+        .petal:nth-child(10) { transform: rotate(202.5deg); }
+        .petal:nth-child(11) { transform: rotate(225deg); }
+        .petal:nth-child(12) { transform: rotate(247.5deg); }
+        .petal:nth-child(13) { transform: rotate(270deg); }
+        .petal:nth-child(14) { transform: rotate(292.5deg); }
+        .petal:nth-child(15) { transform: rotate(315deg); }
+        .petal:nth-child(16) { transform: rotate(337.5deg); }
+        @keyframes bloom {
+            to { opacity: 1; }
+        }
+        .message {
+            position: absolute;
+            bottom: -50px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 20px;
+            color: #8B4513;
+            text-align: center;
+            opacity: 0;
+            animation: showMessage 2s ease-in-out 6s forwards;
+        }
+        @keyframes showMessage {
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="stem"></div>
+        <div class="leaves">
+            <div class="leaf"></div>
+            <div class="leaf"></div>
+        </div>
+        <div class="flower">
+            <div class="center">
+                <div class="petal">You're the most beautiful girl</div>
+                <div class="petal">You're the prettiest</div>
+                <div class="petal">I love you so much</div>
+                <div class="petal">My heart is yours</div>
+                <div class="petal">Forever my love</div>
+                <div class="petal">You make me smile</div>
+                <div class="petal">My everything</div>
+                <div class="petal">Sunshine of my life</div>
+                <div class="petal">You're my dream come true</div>
+                <div class="petal">My one and only</div>
+                <div class="petal">You light up my world</div>
+                <div class="petal">My soulmate</div>
+                <div class="petal">Eternal love</div>
+                <div class="petal">You complete me</div>
+                <div class="petal">My joy</div>
+                <div class="petal">Always yours</div>
+            </div>
+        </div>
+        <div class="message">Happy to have you as my wifey! 🌻</div>
+    </div>
+    <script>
+        // Optional: Add more interactivity if needed, but this is simple CSS animation
+    </script>
+</body>
+</html>
